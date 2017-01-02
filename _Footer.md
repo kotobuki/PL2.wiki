@@ -1,0 +1,1 @@
+[サポートサイトのホームへ](https://kotobuki.github.io/PL2/)
