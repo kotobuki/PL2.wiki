@@ -14,3 +14,4 @@
 	* メーカー：[さくらインターネット株式会社](https://www.sakura.ad.jp/)
 	* 通信規格：LTE
 	* Arduino Unoとの接続：Arduino用シールド
+	* 関連記事：[Sakura IoT PlartformでIncoming Webhookを試す](http://qiita.com/mayfair/items/acaf641f3e3dd77e40fc)
